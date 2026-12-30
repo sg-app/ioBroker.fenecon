@@ -189,7 +189,7 @@ For live validation use the [@iobroker/dev-server](https://github.com/ioBroker/d
 
 MIT License
 
-Copyright (c) 2025-2026 Georg Schreiner <info@sg-app.de>
+Copyright (c) 2025-2027 Georg Schreiner <info@sg-app.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
